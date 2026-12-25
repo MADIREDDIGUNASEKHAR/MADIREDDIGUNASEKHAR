@@ -1,32 +1,30 @@
-# Guna Sekhar Madireddi
+# I build payment, insurance and KYC systems
 
-**Full-Stack Engineer** · SDE 1 at Hala Mobility · India
+Full-stack engineer at **Hala Mobility**, working on an EV-rental platform with 10+ Node.js microservices and a React admin console. About 3 years building production web apps with Node.js, React and MongoDB.
 
-I build production web applications with Node.js, Express, MongoDB and React. My recent work covers payments, insurance and KYC integrations on a microservice EV-rental platform, from API design through to the admin UI.
+**[Portfolio](https://gunasekhar-portfolio-iota.vercel.app/)** · [Resume (PDF)](https://gunasekhar-portfolio-iota.vercel.app/resume/Guna_Sekhar_Madireddi_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/gunasekhar-madireddi-1743401b4/) · [Email](mailto:guna281sekhar@gmail.com)
 
-[Portfolio](https://gunasekhar-portfolio-iota.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/gunasekhar-madireddi-1743401b4/) · [Email](mailto:guna281sekhar@gmail.com) · [Certifications](https://www.credly.com/users/guna-sekhar-madireddi)
+## Selected work
 
-## Featured projects
+<a href="https://geofencing-realtime-alert-system.vercel.app"><img src="assets/geofencing-demo.jpg" alt="Geofencing demo: coloured zones drawn on a map of Hyderabad, next to the form for creating a zone" width="100%"></a>
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [NextRoundAI](https://github.com/MADIREDDIGUNASEKHAR/ai-resume-tailoring-agent) | Agent that tailors a resume to a job description, flags fabricated claims, and waits for human approval | Python, LangGraph, FastAPI, React, TypeScript |
-| [Geofencing & Real-Time Alerts](https://github.com/MADIREDDIGUNASEKHAR/geofencing-realtime-alert-system) | Draw zones on a map and get live alerts when a vehicle enters or leaves one | Go, PostGIS, WebSockets, React, TypeScript |
-| [Hotel Offer Orchestrator](https://github.com/MADIREDDIGUNASEKHAR/hotel-offer-orchestrator) | Queries hotel suppliers in parallel and returns the best price for each hotel | Node.js, TypeScript, Temporal, Redis |
-| [Payment Gateway Simulation](https://github.com/MADIREDDIGUNASEKHAR/payment-gateway) | Payment lifecycle with idempotency, retries, a circuit breaker and webhooks | Node.js, Express |
-| [Ocean Across](https://github.com/MADIREDDIGUNASEKHAR/OCEAN_Across) | Marketplace for publishing and booking live sessions | Next.js, Django REST Framework, PostgreSQL |
+**[Geofencing & Real-Time Alerts](https://github.com/MADIREDDIGUNASEKHAR/geofencing-realtime-alert-system)** · [Live demo](https://geofencing-realtime-alert-system.vercel.app)<br>
+Draw zones on a map and get an alert when a vehicle enters or leaves one. A Go service detects crossings with PostGIS and pushes alerts to a React dashboard over WebSockets.
+
+**[NextRoundAI](https://github.com/MADIREDDIGUNASEKHAR/ai-resume-tailoring-agent)**<br>
+Tailors a resume to a job description and flags anything the original doesn't support. A person approves every result before it is saved or emailed. Python, LangGraph and FastAPI, with 62 automated tests.
+
+**[Hotel Offer Orchestrator](https://github.com/MADIREDDIGUNASEKHAR/hotel-offer-orchestrator)**<br>
+Searches hotel suppliers in parallel and returns the best price for each hotel, with partial results if one supplier is down. TypeScript, Temporal and Redis.
 
 ## Experience
 
-- **Hala Mobility**, SDE 1 (Jul 2026 – Present)
-- **Tata Consultancy Services**, Software Developer (Apr 2024 – Jul 2026)
-- **TradioHub**, Full-Stack Intern (Sep 2023 – Mar 2024)
+- **Hala Mobility**, SDE 1 (Jul 2026 – Present). Own the insurance integration end to end. Built the refund approval workflow and KYC flows.
+- **Tata Consultancy Services**, Software Developer (Apr 2024 – Jul 2026). Built billing modules that made charge processing 30% faster and cut manual errors by 40%.
+- **TradioHub**, Full-Stack Intern (Sep 2023 – Mar 2024). Built a trading journal end to end. Broker imports removed 90% of manual data entry.
 
-## Skills
+## Stack
 
-- **Languages:** JavaScript, TypeScript, Python, Go, SQL
-- **Backend:** Node.js, Express, FastAPI, Kafka, REST microservices
-- **Frontend:** React, Next.js, Redux Toolkit, Material UI, Tailwind CSS
-- **Data:** MongoDB, PostgreSQL + PostGIS, Redis
-- **Cloud and tools:** AWS, Docker, Kubernetes, GitHub Actions, Temporal
-- **AI:** LangGraph, LangChain, LLM APIs
+**At work:** Node.js, Express, React, Redux Toolkit, MongoDB, Redis, Kafka, AWS, Docker
+
+**In projects:** TypeScript, Python, Go, PostgreSQL + PostGIS, FastAPI, Temporal, LangGraph
