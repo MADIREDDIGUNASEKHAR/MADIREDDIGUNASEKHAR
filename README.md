@@ -1,37 +1,32 @@
-<h1 align="center">Hi 👋, I'm M.GUNA SEKHAR</h1>
-<h3 align="center">A passionate MERN STACK DEVELOPER from India</h3>
+# Guna Sekhar Madireddi
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=madireddigunasekhar&label=Profile%20views&color=0e75b6&style=flat" alt="madireddigunasekhar" /> </p>
+**Full-Stack Engineer** · SDE 1 at Hala Mobility · India
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=madireddigunasekhar" alt="madireddigunasekhar" /></a> </p>
+I build production web applications with Node.js, Express, MongoDB and React. My recent work covers payments, insurance and KYC integrations on a microservice EV-rental platform, from API design through to the admin UI.
 
-- 🔭 I’m currently working on **MERN STACK**
+[Portfolio](https://gunasekhar-portfolio-iota.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/gunasekhar-madireddi-1743401b4/) · [Email](mailto:guna281sekhar@gmail.com) · [Certifications](https://www.credly.com/users/guna-sekhar-madireddi)
 
-- 🌱 I’m currently learning **MERN STACK DEVELOPMENT**
+## Featured projects
 
-- 👨‍💻 All of my Certifications are available at [https://www.credly.com/users/guna-sekhar-madireddi](https://www.credly.com/users/guna-sekhar-madireddi)
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [NextRoundAI](https://github.com/MADIREDDIGUNASEKHAR/ai-resume-tailoring-agent) | Agent that tailors a resume to a job description, flags fabricated claims, and waits for human approval | Python, LangGraph, FastAPI, React, TypeScript |
+| [Geofencing & Real-Time Alerts](https://github.com/MADIREDDIGUNASEKHAR/geofencing-realtime-alert-system) | Draw zones on a map and get live alerts when a vehicle enters or leaves one | Go, PostGIS, WebSockets, React, TypeScript |
+| [Hotel Offer Orchestrator](https://github.com/MADIREDDIGUNASEKHAR/hotel-offer-orchestrator) | Queries hotel suppliers in parallel and returns the best price for each hotel | Node.js, TypeScript, Temporal, Redis |
+| [Payment Gateway Simulation](https://github.com/MADIREDDIGUNASEKHAR/payment-gateway) | Payment lifecycle with idempotency, retries, a circuit breaker and webhooks | Node.js, Express |
+| [Ocean Across](https://github.com/MADIREDDIGUNASEKHAR/OCEAN_Across) | Marketplace for publishing and booking live sessions | Next.js, Django REST Framework, PostgreSQL |
 
-- 💬 Ask me about **Java,DSA,Oops,React.js,Node.js,JAVA SCRIPT,SQL,CRYPTO**
+## Experience
 
-- 📫 How to reach me **gunasekhar281@gmail.com**
+- **Hala Mobility**, SDE 1 (Jul 2026 – Present)
+- **Tata Consultancy Services**, Software Developer (Apr 2024 – Jul 2026)
+- **TradioHub**, Full-Stack Intern (Sep 2023 – Mar 2024)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/gunasekhar madireddi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="gunasekhar madireddi" height="30" width="40" /></a>
-<a href="https://fb.com/guna sekhar madireddi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="guna sekhar madireddi" height="30" width="40" /></a>
-<a href="https://instagram.com/guna_sekhar_madireddi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="guna_sekhar_madireddi" height="30" width="40" /></a>
-</p>
+## Skills
 
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> <a href="https://unrealengine.com/" target="_blank"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a> </p>
-<hr>
-
-<p align="center">
-  <img src="https://github.com/ishikkkkaaaa/ishikkkkaaaa/raw/output/github-contribution-grid-snake.svg" alt="snake"></center>
-</p>
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=madireddigunasekhar&show_icons=true&locale=en&layout=compact" alt="madireddigunasekhar" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=madireddigunasekhar&show_icons=true&locale=en" alt="madireddigunasekhar" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=madireddigunasekhar&" alt="madireddigunasekhar" /></p>
+- **Languages:** JavaScript, TypeScript, Python, Go, SQL
+- **Backend:** Node.js, Express, FastAPI, Kafka, REST microservices
+- **Frontend:** React, Next.js, Redux Toolkit, Material UI, Tailwind CSS
+- **Data:** MongoDB, PostgreSQL + PostGIS, Redis
+- **Cloud and tools:** AWS, Docker, Kubernetes, GitHub Actions, Temporal
+- **AI:** LangGraph, LangChain, LLM APIs
