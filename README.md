@@ -1,4 +1,4 @@
-# Software Development Engineer who can build any product
+# Software Development Engineer who likes to build any product and take on new challenges
 
 Full-stack engineer at **Hala Mobility**, working on an EV-rental platform with 10+ Node.js microservices and a React admin console. About 3 years building production web apps with Node.js, React and MongoDB.
 
