@@ -4,9 +4,9 @@ Full-stack engineer at **Hala Mobility**, working on an EV-rental platform with 
 
 **[Portfolio](https://gunasekhar-portfolio-iota.vercel.app/)** · [Resume (PDF)](https://gunasekhar-portfolio-iota.vercel.app/resume/Guna_Sekhar_Madireddi_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/gunasekhar-madireddi-1743401b4/) · [Email](mailto:guna281sekhar@gmail.com)
 
-## Selected work
+<a href="https://gunasekhar-portfolio-iota.vercel.app/"><img src="assets/portfolio.jpg" alt="Portfolio home page: Guna Sekhar, Full-Stack Engineer, over a 3D city with a road running through it" width="100%"></a>
 
-<a href="https://geofencing-realtime-alert-system.vercel.app"><img src="assets/geofencing-demo.jpg" alt="Geofencing demo: coloured zones drawn on a map of Hyderabad, next to the form for creating a zone" width="100%"></a>
+## Selected work
 
 **[Geofencing & Real-Time Alerts](https://github.com/MADIREDDIGUNASEKHAR/geofencing-realtime-alert-system)** · [Live demo](https://geofencing-realtime-alert-system.vercel.app)<br>
 Draw zones on a map and get an alert when a vehicle enters or leaves one. A Go service detects crossings with PostGIS and pushes alerts to a React dashboard over WebSockets.
